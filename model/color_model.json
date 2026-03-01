@@ -1,0 +1,53 @@
+{
+  "red1_lower": [
+    0,
+    30,
+    44
+  ],
+  "red1_upper": [
+    10,
+    255,
+    255
+  ],
+  "red2_lower": [
+    160,
+    30,
+    44
+  ],
+  "red2_upper": [
+    180,
+    255,
+    255
+  ],
+  "brown_lower": [
+    17,
+    33,
+    46
+  ],
+  "brown_upper": [
+    29,
+    255,
+    240
+  ],
+  "yellow_lower": [
+    19,
+    33,
+    46
+  ],
+  "yellow_upper": [
+    37,
+    255,
+    255
+  ],
+  "sat_min": 33,
+  "val_min": 62,
+  "lab_b_min": 136,
+  "morph_kernel": 5,
+  "morph_close_iter": 2,
+  "morph_open_iter": 1,
+  "meta": {
+    "num_images": 85,
+    "background_pixels": 762619958,
+    "stain_pixels": 68205111
+  }
+}
